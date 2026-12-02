@@ -1,6 +1,14 @@
-"""
-mapa_romenia
-"""
+# -*- coding: utf-8 -*-
+# mapa.py — os DADOS do problema (Fase 1)
+#
+# Mapa rodoviário da Romênia (Figura 3.2 do Russell & Norvig) e a heurística
+# h(n) = distância em linha reta até Bucareste (Figura 3.22).
+# Este arquivo só guarda dados: ele não imprime nada quando é executado.
+# Os outros arquivos do projeto fazem "from mapa import ..." para usá-los.
+
+# ----- PASSO 1: o mapa como um dicionário -----
+# Chave = nome da cidade (texto)
+# Valor = lista de tuplas (vizinho, custo da estrada em km)
 
 mapa_romenia = {
     'Arad': [('Zerind', 75), ('Sibiu', 140), ('Timisoara', 118)],
@@ -24,6 +32,9 @@ mapa_romenia = {
     'Iasi': [('Vaslui', 92), ('Neamt', 87)],
     'Neamt': [('Iasi', 87)]
 }
+
+# ----- PASSO 2: a heurística como outro dicionário -----
+# Chave = cidade, Valor = distância em linha reta (km) daquela cidade até Bucareste
 
 heuristica_bucareste = {
     'Arad': 366,
