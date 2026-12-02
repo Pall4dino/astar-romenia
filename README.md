@@ -3,7 +3,9 @@
 Busca A\* em Python: o caminho mais barato de **Arad** até **Bucareste** no mapa rodoviário da Romênia (Russell & Norvig, cap. 3), construída em 6 fases na disciplina de Engenharia de Software.
 
 **Aluno:** Pablo Yuri Ventura Palladino
+
 **Curso:** Análise e Desenvolvimento de Sistemas (ADS), Fatec Araraquara
+
 **Disciplina:** Engenharia de Software
 
 ---
